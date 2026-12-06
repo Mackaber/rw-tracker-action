@@ -1,0 +1,11 @@
+{
+  "name": "rw-tracker-action",
+  "version": "0.0.0",
+  "private": false,
+  "description": "GitHub Action for recording R/W Tracker writing activity.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "echo 'Build is implemented in Step 4.'"
+  }
+}
+
